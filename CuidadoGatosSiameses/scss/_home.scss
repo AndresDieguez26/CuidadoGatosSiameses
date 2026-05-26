@@ -1,0 +1,53 @@
+.indexHeader {
+  background-image: url(../img/backgroundgatosiameses.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 10%;
+  position: relative;
+  height: 90vh;
+
+  h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: $color-blanco;
+  }
+
+  p {
+    color: $color-blanco;
+    max-width: 35rem;
+  }
+}
+
+.indexHeaderInferior {
+  @include flex-column-center;
+  height: 100vh;
+  padding: 0 1rem;
+}
+
+.botonPrincipal,
+.botonCard {
+  display: inline-block;
+  background-color: $color-principal;
+  color: $color-blanco;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid $color-blanco;
+  text-decoration: none;
+  width: fit-content;
+  transition: transform .3s ease, background-color .3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    background-color: $color-acento;
+    color: $color-principal;
+  }
+}
+
+.sobreNosotrosContainer {
+  display: grid;
+  gap: 16px;
+
+  article {
+    @include card-hover;
+  }
+}

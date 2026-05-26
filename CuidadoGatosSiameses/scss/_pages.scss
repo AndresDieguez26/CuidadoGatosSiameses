@@ -1,0 +1,51 @@
+.paginaInterna {
+  padding-top: 4rem;
+}
+
+.pageHero {
+  background-image: url(../img/fotoparaback.jpg.jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  min-height: 45vh;
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    color: $color-blanco;
+    min-height: 45vh;
+    padding: 2rem;
+    @include flex-column-center;
+    align-items: flex-start;
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    p {
+      max-width: 42rem;
+    }
+  }
+}
+
+.contactForm {
+  max-width: 45rem;
+  margin: 0 auto 2rem;
+  background-color: $color-secundario;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: $sombra-suave;
+}
+
+.botonFormulario {
+  background-color: $color-principal;
+  border: none;
+  transition: transform .3s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    background-color: $color-acento;
+  }
+}

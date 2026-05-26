@@ -1,0 +1,20 @@
+.indexfooter {
+  padding: 2rem 1rem;
+  background-color: $color-principal;
+  color: $color-blanco;
+  text-align: center;
+
+  img {
+    width: 3rem;
+  }
+}
+
+.flexfooter {
+  max-width: 40rem;
+  margin: 0 auto;
+
+  a {
+    display: flex;
+    align-items: center;
+  }
+}

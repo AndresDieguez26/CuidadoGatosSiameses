@@ -1,0 +1,14 @@
+@mixin flex-column-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@mixin card-hover {
+  transition: transform .3s ease, box-shadow .3s ease;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: $sombra-suave;
+  }
+}

@@ -1,0 +1,53 @@
+@media (min-width: 500px) {
+  .indexHeaderInferior {
+    width: 70%;
+    max-width: 30rem;
+    padding: 0 3rem;
+  }
+
+  .indexfooter {
+    display: block;
+  }
+}
+
+@media (min-width: 800px) {
+  .indexHeaderInferior {
+    margin: 0 auto;
+  }
+
+  .sobreNosotrosContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .socios-grid {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sobreNosotrosContainer {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .indexHeader h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .pageHero__content h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-img {
+    height: 20rem;
+  }
+
+  .galeriaTexto {
+    padding: 1rem;
+
+    h5 {
+      font-size: 1.1rem;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+* {
+  font-family: $fuente-principal;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: $color-texto;
+}
+
+.oscurecer-fondo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 0.5);
+}
+
+.titulosecciones {
+  text-decoration: underline;
+  text-underline-offset: 0.5rem;
+  margin: 1rem 1rem 2rem;
+}

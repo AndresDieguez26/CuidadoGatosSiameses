@@ -1,0 +1,30 @@
+.siteHeader,
+.indexHeader {
+  img {
+    width: 5rem;
+    border-radius: 50%;
+  }
+
+  ul {
+    text-align: center;
+    list-style: none;
+  }
+
+  nav ul li a {
+    font-weight: 500;
+    text-decoration: none;
+  }
+}
+
+.customNav {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .15);
+
+  .nav-link {
+    transition: color .3s ease, transform .3s ease;
+
+    &:hover {
+      color: $color-acento;
+      transform: translateY(-2px);
+    }
+  }
+}
